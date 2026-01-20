@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Contact — Acme Projects</title>
+  <meta name="description" content="Contact Acme Projects — enquiries and forms.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Acme Projects</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>Contact Us</h1>
+    <p>Phone: <a href="tel:+60312345678">+60 3-123 45678</a></p>
+    <p>Email: <a href="mailto:info@acmeprojects.my">info@acmeprojects.my</a></p>
+
+    <section>
+      <h2>Enquiry Form</h2>
+      <!-- Replace the src with your real Microsoft Form embed URL -->
+      <iframe title="Enquiry Form" src="https://forms.office.com/Pages/ResponsePage.aspx?embedded=true" frameborder="0" class="form-iframe"></iframe>
+    </section>
+  </main>
+
+  <a class="floating-whatsapp" href="https://wa.me/60312345678" aria-label="WhatsApp chat" target="_blank" rel="noopener">WhatsApp</a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Acme Projects. <a href="privacy.html">Privacy Policy</a></p>
+      <p>Call us: <a href="tel:+60312345678">+60 3-123 45678</a> • Email: <a href="mailto:info@acmeprojects.my">info@acmeprojects.my</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/projects.js"></script>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

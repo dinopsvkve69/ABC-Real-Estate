@@ -1,0 +1,38 @@
+[
+  {
+    "project_id": "P001",
+    "project_name": "Riverside Residences",
+    "location": "Kuala Lumpur",
+    "short_desc": "Modern riverside apartments with city views.",
+    "full_desc": "Riverside Residences offers contemporary living spaces, landscaped gardens and easy transit access.",
+    "status": "Active",
+    "price_from": "RM450,000",
+    "image_url": "assets/img/project1.svg",
+    "whatsapp_msg": "Hi, I am interested in Riverside Residences",
+    "form_project_name": "Riverside Residences"
+  },
+  {
+    "project_id": "P002",
+    "project_name": "Hillside Villas",
+    "location": "Penang",
+    "short_desc": "Exclusive hillside villas with private terraces.",
+    "full_desc": "Hillside Villas combine privacy and premium finishes, perfect for family living.",
+    "status": "Active",
+    "price_from": "RM1,200,000",
+    "image_url": "assets/img/project2.svg",
+    "whatsapp_msg": "Hi, I am interested in Hillside Villas",
+    "form_project_name": "Hillside Villas"
+  },
+  {
+    "project_id": "P003",
+    "project_name": "Seaview Condos",
+    "location": "Langkawi",
+    "short_desc": "Seaside condominiums — limited release.",
+    "full_desc": "Seaview Condos are a limited collection of seafront residences, coming soon.",
+    "status": "Inactive",
+    "price_from": "RM800,000",
+    "image_url": "assets/img/project3.svg",
+    "whatsapp_msg": "Hi, I am interested in Seaview Condos",
+    "form_project_name": "Seaview Condos"
+  }
+]

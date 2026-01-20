@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Project Detail — Acme Projects</title>
+  <meta name="description" content="Project details and enquiries.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Acme Projects</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="project-detail">
+      <!-- Dynamic project detail (JS) -->
+    </div>
+  </main>
+
+  <a class="floating-whatsapp" href="https://wa.me/60312345678" aria-label="WhatsApp chat" target="_blank" rel="noopener">WhatsApp</a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Acme Projects. <a href="privacy.html">Privacy Policy</a></p>
+      <p>Call us: <a href="tel:+60123456789">+60 12-345 6789</a> • Email: <a href="mailto:info@company.com">info@company.com</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/projects.js"></script>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

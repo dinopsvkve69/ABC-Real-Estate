@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Acme Projects — Home</title>
+  <meta name="description" content="Acme Projects — Professional property development and project listings.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Acme Projects</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Building better communities</h1>
+        <p class="lead">Quality property developments with transparent pricing and trusted delivery.</p>
+        <p><a class="btn" href="projects.html">View Projects</a></p>
+      </div>
+    </section>
+
+    <section class="container" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured Projects</h2>
+      <div id="home-projects" class="cards-grid" aria-live="polite">
+        <!-- Dynamic featured projects (JS) -->
+      </div>
+    </section>
+
+    <section class="container about-brief">
+      <h3>Why choose us</h3>
+      <p>We deliver projects on time and maintain high standards in design, value and sustainability.</p>
+    </section>
+  </main>
+
+  <a class="floating-whatsapp" href="https://wa.me/60312345678" aria-label="WhatsApp chat" target="_blank" rel="noopener">WhatsApp</a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Acme Projects. <a href="privacy.html">Privacy Policy</a></p>
+      <p>Call us: <a href="tel:+60312345678">+60 3-123 45678</a> • Email: <a href="mailto:info@acmeprojects.my">info@acmeprojects.my</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/projects.js"></script>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
